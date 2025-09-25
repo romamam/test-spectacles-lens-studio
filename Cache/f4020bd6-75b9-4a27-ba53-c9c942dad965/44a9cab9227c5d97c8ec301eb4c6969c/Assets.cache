@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    815a6f45-4064-46b7-ac4f-d1889ab49f5f: f4020bd6-75b9-4a27-ba53-c9c942dad965/44a9cab9227c5d97c8ec301eb4c6969c/Data/Normal.png
+  Assets:
+    - !<FileTexture/815a6f45-4064-46b7-ac4f-d1889ab49f5f>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 1
+        Height: 1
+  SourceHash: 44a9cab9227c5d97c8ec301eb4c6969c
+  FileHash: 0e2a8f3564238e5b57e61a975c12e8cf
+  NativePackageItems:
+    []

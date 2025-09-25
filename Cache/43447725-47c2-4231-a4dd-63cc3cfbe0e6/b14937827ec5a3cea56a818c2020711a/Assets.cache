@@ -1,0 +1,10 @@
+- !<AssetCache>
+  AssetFiles:
+    5bb7c787-50d9-42b5-a0e4-d2fd4a5d7f22: 43447725-47c2-4231-a4dd-63cc3cfbe0e6/b14937827ec5a3cea56a818c2020711a/Data/Interactable
+  Assets:
+    - !<BinAsset/5bb7c787-50d9-42b5-a0e4-d2fd4a5d7f22>
+      PackagePath: ""
+  SourceHash: b14937827ec5a3cea56a818c2020711a
+  FileHash: 7f498d4624c30160d8984701d306aa99
+  NativePackageItems:
+    []

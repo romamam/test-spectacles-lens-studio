@@ -1,0 +1,17 @@
+- !<AssetCache>
+  AssetFiles:
+    bd151123-2d99-4d6c-87e2-a3978851ca1f: 38417a2b-43c4-4ba9-9f8a-89cd1176e924/ac96cb87b513efde510038bf6f3f4e55/Data/BoxMesh.mesh
+  Assets:
+    - !<FileMesh/bd151123-2d99-4d6c-87e2-a3978851ca1f>
+      PackagePath: ""
+      Info: !<MeshInfo>
+        Triangles: 12
+        Vertices: 24
+        Blendshapes:
+          []
+        Joints: 0
+        AabbSize: {x: 0.999999, y: 0.999999, z: 0.999999}
+  SourceHash: ac96cb87b513efde510038bf6f3f4e55
+  FileHash: 15029ed3b0de51096783f94ebdf80156
+  NativePackageItems:
+    []

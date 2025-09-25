@@ -1,0 +1,84 @@
+- !<ObjectPrefab/6fe8cafb-29c7-4d53-a4cf-10ae9d915470>
+  PackagePath: ""
+  objects:
+    - !<own> 1bf27c5b-f01e-4966-a13e-aa81c698ca75
+  LazyLoading: false
+  RetainAssets: true
+- !<RenderMeshVisual/03b26f2b-7f8b-4bdd-a784-e598fa06f67e>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 2e2fcfa0-9ae7-4c0b-b1a8-72adb4108fb7
+  Mesh: !<reference> e542623c-1432-4bfa-881d-a28905bd9e57
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ScriptComponent/16f5de0d-2397-4128-a8e0-0c3fd31c078a>
+  PrefabRemaps:
+    []
+  Name: PortalZone
+  Enabled: true
+  ScriptAsset: !<reference> bb1c60f3-148c-4aff-9d49-dddb823a53bc
+  ScriptInputsDefault:
+    portalId: true
+    portalMode: true
+    directTarget: true
+    teleportOffset: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      trigger: !<reference.ColliderComponent> 5b3eccff-53c2-4b07-90f1-a12471b36cd9
+      portalId: ""
+      portalMode: network
+      directTarget: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      teleportOffset: !<float> 1.000000
+  ScriptTypes:
+    "":
+      {}
+- !<SceneObject/1bf27c5b-f01e-4966-a13e-aa81c698ca75>
+  PrefabRemaps:
+    []
+  Name: "Portal_#"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: -113.558937}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 20.000000, y: 20.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 03b26f2b-7f8b-4bdd-a784-e598fa06f67e
+    - !<own> 5b3eccff-53c2-4b07-90f1-a12471b36cd9
+    - !<own> 16f5de0d-2397-4128-a8e0-0c3fd31c078a
+- !<ColliderComponent/5b3eccff-53c2-4b07-90f1-a12471b36cd9>
+  PrefabRemaps:
+    []
+  Name: Physics Collider
+  Enabled: true
+  Shape: !<Box>
+    FitVisual: true
+    Size: {x: 15.000000, y: 15.000000, z: 15.000000}
+  Matter: !<reference> 00000000-0000-0000-0000-000000000000
+  Filter: !<reference> 00000000-0000-0000-0000-000000000000
+  OverlapFilter: !<reference> 00000000-0000-0000-0000-000000000000
+  WorldSettings: !<reference> 00000000-0000-0000-0000-000000000000
+  EnableSmoothing: false
+  PositionTension: 30.000000
+  RotationTension: 30.000000
+  ForceCompound: false
+  Intangible: true
+  ShowCollider: true

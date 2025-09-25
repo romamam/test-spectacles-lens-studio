@@ -1,0 +1,28 @@
+- !<AssetImportMetadata/2afb4ff3-ff76-47f9-b5e9-886f792c8a85>
+  ImportedAssetIds:
+    FileMesh: !<reference> 0eb5f8e5-9e13-451f-87e3-60807468f51d
+  ImporterName: FileMeshImporter
+  PrimaryAsset: !<reference> 0eb5f8e5-9e13-451f-87e3-60807468f51d
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    FileMesh: !<own> 00000000-0000-0000-0000-000000000000
+  DependentFiles:
+    []
+  ImporterSettings: !<FileMeshImporterSettings>
+    ModifiedVertexFormats:
+      normal: Float
+      position: Float
+      tangent: Float
+      texture0: Float
+  CompressionSettings: !<SingleCompressionSettings>
+    CompressorName: Draco
+    CompressionSettings: !<MeshCompressionSettings>
+      EnableDracoCompression: false
+      CompressionLevel: 0
+      PositionBits: 11
+      TexcoordBits: 10
+      NormalBits: 8
+      ColorBits: 8

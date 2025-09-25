@@ -1,0 +1,65 @@
+- !<AssetImportMetadata/6809f3df-ae58-4490-8362-394cb7ca652f>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> f2c433ff-ea99-4e17-ad3b-5acee98eb11f
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> f2c433ff-ea99-4e17-ad3b-5acee98eb11f
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> fc0040fa-7db1-4fb4-ad1b-506bddc7eebc
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/fc0040fa-7db1-4fb4-ad1b-506bddc7eebc>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: 3bb6aa5d-847a-4c42-a795-e8d820c28cff
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    clickSound: false
+    interactable: false
+    meshVisual: false
+    offMaterial: false
+    onMaterial: false
+    switchType: false
+    targetPortalId: false
+    targetPortalObject: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - interactable: !<MappingBased.AssignableType> 00000000-0000-0000-0000-000000000000
+      switchType: portal_toggle
+      targetPortalObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      targetPortalId: ""
+      onMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      offMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      meshVisual: !<reference.RenderMeshVisual> 00000000-0000-0000-0000-000000000000
+      clickSound: !<reference.AudioComponent> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input AssignableType interactable {"hint":"Interactable компонент для взаємодії з перемикачем"}'
+    - "// @input string switchType = \"global_toggle\" {\"hint\":\"Тип перемикача: 'portal_toggle' - один портал, 'mode_switch' - режим, 'global_toggle' - всі портали\"}"
+    - '// @input SceneObject targetPortalObject {"hint":"SceneObject з PortalZone компонентом (тільки для portal_toggle)"}'
+    - '// @input string targetPortalId {"hint":"Або вкажіть Portal ID для пошуку портала за ідентифікатором"}'
+    - '// @input Asset.Material onMaterial {"hint":"Матеріал для увімкненого стану"}'
+    - '// @input Asset.Material offMaterial {"hint":"Матеріал для вимкненого стану"}'
+    - '// @input Component.RenderMeshVisual meshVisual {"hint":"Mesh візуал для зміни матеріалу"}'
+    - '// @input Component.AudioComponent clickSound {"hint":"Звук при натисканні (опціонально)"}'

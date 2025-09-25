@@ -1,0 +1,50 @@
+- !<AssetImportMetadata/67fff209-2861-4da7-aa3e-24dff8a3057d>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> c513960f-c610-46a4-a5e6-5b5a8b39a88e
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> c513960f-c610-46a4-a5e6-5b5a8b39a88e
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> ec770764-0c57-4a73-8b9f-8aa1ae203712
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/ec770764-0c57-4a73-8b9f-8aa1ae203712>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: 28052da1-b332-4e3f-a2c9-14dd42427089
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    defaultMaterial: false
+    meshVisual: false
+    selectedMaterial: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - meshVisual: !<reference.RenderMeshVisual> 00000000-0000-0000-0000-000000000000
+      selectedMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      defaultMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input Component.RenderMeshVisual meshVisual {"hint":"The mesh whose material will change"}'
+    - '// @input Asset.Material selectedMaterial {"hint":"Material when selected (holding)"}'
+    - '// @input Asset.Material defaultMaterial {"hint":"Default material"}'

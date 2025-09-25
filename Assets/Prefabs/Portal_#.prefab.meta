@@ -1,0 +1,108 @@
+- !<AssetImportMetadata/c0f4e4a0-2752-458c-891a-77a9342ec6d0>
+  ImportedAssetIds:
+    ObjectPrefab: !<reference> 6fe8cafb-29c7-4d53-a4cf-10ae9d915470
+  ImporterName: ObjectPrefabImporter
+  PrimaryAsset: !<reference> 6fe8cafb-29c7-4d53-a4cf-10ae9d915470
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    ObjectPrefab: !<own> fcfbd300-a91f-43c5-ab5f-9e20c87dfa2e
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ObjectPrefab/32b77a38-bfaf-45c6-b713-3e1b9a37d4ca>
+  PackagePath: ""
+  objects:
+    - !<own> 96ced05d-adfe-43f8-ae6a-f5fbaaedb109
+  LazyLoading: false
+  RetainAssets: true
+- !<RenderMeshVisual/95cdda61-4e6b-40d8-9762-ddedbc4bbecb>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 15b4d80c-84af-414f-8107-a44acf259dc0
+  Mesh: !<reference> e542623c-1432-4bfa-881d-a28905bd9e57
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/96ced05d-adfe-43f8-ae6a-f5fbaaedb109>
+  PrefabRemaps:
+    []
+  Name: "Portal_#"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: -113.558937}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 20.000000, y: 20.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 95cdda61-4e6b-40d8-9762-ddedbc4bbecb
+    - !<own> e0905573-3cef-4db6-aa8c-97d48bdfacf0
+    - !<own> d5a39eed-1bb7-4ac6-8da8-9b635ff8a49e
+- !<ScriptComponent/d5a39eed-1bb7-4ac6-8da8-9b635ff8a49e>
+  PrefabRemaps:
+    []
+  Name: PortalZone
+  Enabled: true
+  ScriptAsset: !<reference> bb1c60f3-148c-4aff-9d49-dddb823a53bc
+  ScriptInputsDefault:
+    portalId: true
+    portalMode: true
+    directTarget: true
+    teleportOffset: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      trigger: !<reference.ColliderComponent> e0905573-3cef-4db6-aa8c-97d48bdfacf0
+      portalId: ""
+      portalMode: network
+      directTarget: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      teleportOffset: !<float> 1.000000
+  ScriptTypes:
+    "":
+      {}
+- !<ColliderComponent/e0905573-3cef-4db6-aa8c-97d48bdfacf0>
+  PrefabRemaps:
+    []
+  Name: Physics Collider
+  Enabled: true
+  Shape: !<Box>
+    FitVisual: true
+    Size: {x: 15.000000, y: 15.000000, z: 15.000000}
+  Matter: !<reference> 00000000-0000-0000-0000-000000000000
+  Filter: !<reference> 00000000-0000-0000-0000-000000000000
+  OverlapFilter: !<reference> 00000000-0000-0000-0000-000000000000
+  WorldSettings: !<reference> 00000000-0000-0000-0000-000000000000
+  EnableSmoothing: false
+  PositionTension: 30.000000
+  RotationTension: 30.000000
+  ForceCompound: false
+  Intangible: true
+  ShowCollider: true
+- !<ObjectPrefabAssetData/fcfbd300-a91f-43c5-ab5f-9e20c87dfa2e>
+  SourceRemaps:
+    - 03b26f2b-7f8b-4bdd-a784-e598fa06f67e: 95cdda61-4e6b-40d8-9762-ddedbc4bbecb
+    - 16f5de0d-2397-4128-a8e0-0c3fd31c078a: d5a39eed-1bb7-4ac6-8da8-9b635ff8a49e
+    - 1bf27c5b-f01e-4966-a13e-aa81c698ca75: 96ced05d-adfe-43f8-ae6a-f5fbaaedb109
+    - 5b3eccff-53c2-4b07-90f1-a12471b36cd9: e0905573-3cef-4db6-aa8c-97d48bdfacf0
+    - 6fe8cafb-29c7-4d53-a4cf-10ae9d915470: 32b77a38-bfaf-45c6-b713-3e1b9a37d4ca
+  SourceState: !<own> 32b77a38-bfaf-45c6-b713-3e1b9a37d4ca

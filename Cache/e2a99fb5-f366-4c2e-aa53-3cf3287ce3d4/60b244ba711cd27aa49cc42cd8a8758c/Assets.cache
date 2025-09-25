@@ -1,0 +1,10 @@
+- !<AssetCache>
+  AssetFiles:
+    10980f22-ed5b-4df3-9d38-49c4104847db: e2a99fb5-f366-4c2e-aa53-3cf3287ce3d4/60b244ba711cd27aa49cc42cd8a8758c/Data/README_Portal_Setup.md
+  Assets:
+    - !<MarkdownAsset/10980f22-ed5b-4df3-9d38-49c4104847db>
+      PackagePath: ""
+  SourceHash: 60b244ba711cd27aa49cc42cd8a8758c
+  FileHash: 2453be0f8a93fe3556bbf81b561f4495
+  NativePackageItems:
+    []

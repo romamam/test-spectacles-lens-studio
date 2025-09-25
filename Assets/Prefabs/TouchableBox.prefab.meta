@@ -1,0 +1,204 @@
+- !<AssetImportMetadata/f6ba3c38-2166-4f1c-9a41-14b849d7592b>
+  ImportedAssetIds:
+    ObjectPrefab: !<reference> 4d5ab3c7-460b-4b1e-8970-69f7644bb8f3
+  ImporterName: ObjectPrefabImporter
+  PrimaryAsset: !<reference> 4d5ab3c7-460b-4b1e-8970-69f7644bb8f3
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    ObjectPrefab: !<own> b0fc640a-ffe4-43e2-836b-812dcc0bfc9c
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptComponent/16a093c0-c3bb-41df-8489-a4723e138fce>
+  PrefabRemaps:
+    []
+  Name: DragBox
+  Enabled: true
+  ScriptAsset: !<reference> c513960f-c610-46a4-a5e6-5b5a8b39a88e
+  ScriptInputsDefault:
+    {}
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      meshVisual: !<reference.RenderMeshVisual> 424185cd-88bc-4051-af5b-d18809be00df
+      selectedMaterial: !<reference.Material> d7122fa6-fa8e-4212-b275-bf9c3231a0f1
+      defaultMaterial: !<reference.Material> 2e2fcfa0-9ae7-4c0b-b1a8-72adb4108fb7
+  ScriptTypes:
+    "":
+      {}
+- !<ScriptComponent/17a981a3-ead2-49d0-956c-aec7a8e4fa6f>
+  PrefabRemaps:
+    []
+  Name: InteractableManipulation
+  Enabled: true
+  ScriptAsset: !<reference> 664b556b-1946-4c2c-866a-e675b4e86006
+  ScriptInputsDefault:
+    manipulateRootSceneObject: true
+    minimumScaleFactor: true
+    maximumScaleFactor: true
+    enableTranslation: true
+    enableRotation: true
+    enableScale: true
+    enableStretchZ: true
+    showStretchZProperties: true
+    zStretchFactorMin: true
+    zStretchFactorMax: true
+    useFilter: true
+    showFilterProperties: true
+    minCutoff: true
+    beta: true
+    dcutoff: true
+    showTranslationProperties: true
+    _enableXTranslation: true
+    _enableYTranslation: true
+    _enableZTranslation: true
+    showRotationProperties: true
+    _rotationAxis: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      manipulateRootSceneObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      minimumScaleFactor: 0.250000
+      maximumScaleFactor: !<float> 20.000000
+      enableTranslation: true
+      enableRotation: true
+      enableScale: true
+      enableStretchZ: true
+      showStretchZProperties: false
+      zStretchFactorMin: !<float> 1.000000
+      zStretchFactorMax: !<float> 12.000000
+      useFilter: true
+      showFilterProperties: false
+      minCutoff: !<float> 2.000000
+      beta: 0.015000
+      dcutoff: !<float> 1.000000
+      showTranslationProperties: false
+      _enableXTranslation: true
+      _enableYTranslation: true
+      _enableZTranslation: true
+      showRotationProperties: false
+      _rotationAxis: All
+  ScriptTypes:
+    "":
+      {}
+- !<RenderMeshVisual/424185cd-88bc-4051-af5b-d18809be00df>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 2e2fcfa0-9ae7-4c0b-b1a8-72adb4108fb7
+  Mesh: !<reference> 0eb5f8e5-9e13-451f-87e3-60807468f51d
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ScriptComponent/47bc4722-361d-4c71-9971-0c3d1efb2694>
+  PrefabRemaps:
+    []
+  Name: Interactable
+  Enabled: true
+  ScriptAsset: !<reference> 652e631a-22d0-4941-9f74-2943df59f34c
+  ScriptInputsDefault:
+    targetingMode: true
+    enableInstantDrag: true
+    isScrollable: true
+    allowMultipleInteractors: true
+    enablePokeDirectionality: true
+    acceptableXDirections: true
+    acceptableYDirections: true
+    acceptableZDirections: true
+    useFilteredPinch: true
+    isSynced: true
+    acceptableSyncInteractionTypes: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      targetingMode: !<float> 3.000000
+      enableInstantDrag: false
+      isScrollable: false
+      allowMultipleInteractors: true
+      enablePokeDirectionality: false
+      acceptableXDirections: !<float> 0.000000
+      acceptableYDirections: !<float> 0.000000
+      acceptableZDirections: !<float> 1.000000
+      useFilteredPinch: false
+      isSynced: false
+      acceptableSyncInteractionTypes: !<float> 7.000000
+  ScriptTypes:
+    "":
+      {}
+- !<SceneObject/9f64078d-2cae-4877-b8ae-33ba07af0620>
+  PrefabRemaps:
+    []
+  Name: TouchableBox
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 2.425212, y: 0.000000, z: -24.141491}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 10.000000, y: 10.000000, z: 10.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 424185cd-88bc-4051-af5b-d18809be00df
+    - !<own> 47bc4722-361d-4c71-9971-0c3d1efb2694
+    - !<own> d40c22c0-30fa-4e68-8444-ab236ea84df6
+    - !<own> 17a981a3-ead2-49d0-956c-aec7a8e4fa6f
+    - !<own> 16a093c0-c3bb-41df-8489-a4723e138fce
+- !<ObjectPrefabAssetData/b0fc640a-ffe4-43e2-836b-812dcc0bfc9c>
+  SourceRemaps:
+    - 2f5148cf-8c7b-4f99-b383-015104ae557f: 47bc4722-361d-4c71-9971-0c3d1efb2694
+    - 4d17e633-498e-4ca2-85f3-1583f9cdb8e6: 424185cd-88bc-4051-af5b-d18809be00df
+    - 4d5ab3c7-460b-4b1e-8970-69f7644bb8f3: bae694ab-e4b6-42d4-aaa4-853f1145cda9
+    - 6bdca379-7354-42c8-a3f2-c2b0a16ff4d3: 17a981a3-ead2-49d0-956c-aec7a8e4fa6f
+    - 9cb38c16-edd5-4463-980f-943269526b4f: d40c22c0-30fa-4e68-8444-ab236ea84df6
+    - bf270001-c9f3-4a9a-b879-07c9df68929c: 9f64078d-2cae-4877-b8ae-33ba07af0620
+    - cd7fdb78-e76a-4945-bc99-73f284b08e28: 16a093c0-c3bb-41df-8489-a4723e138fce
+  SourceState: !<own> bae694ab-e4b6-42d4-aaa4-853f1145cda9
+- !<ObjectPrefab/bae694ab-e4b6-42d4-aaa4-853f1145cda9>
+  PackagePath: ""
+  objects:
+    - !<own> 9f64078d-2cae-4877-b8ae-33ba07af0620
+  LazyLoading: false
+  RetainAssets: true
+- !<BodyComponent/d40c22c0-30fa-4e68-8444-ab236ea84df6>
+  PrefabRemaps:
+    []
+  Name: Physics Body
+  Enabled: true
+  Shape: !<Box>
+    FitVisual: true
+    Size: {x: 15.000000, y: 15.000000, z: 15.000000}
+  Matter: !<reference> 00000000-0000-0000-0000-000000000000
+  Filter: !<reference> 00000000-0000-0000-0000-000000000000
+  OverlapFilter: !<reference> 00000000-0000-0000-0000-000000000000
+  WorldSettings: !<reference> 00000000-0000-0000-0000-000000000000
+  EnableSmoothing: false
+  PositionTension: 30.000000
+  RotationTension: 30.000000
+  ForceCompound: false
+  Intangible: false
+  ShowCollider: false
+  Dynamic: false
+  BodySetting: Density
+  BodySettingValue: 1.000000
+  Damping: 0.000000
+  AngularDamping: 0.000000
